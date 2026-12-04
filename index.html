@@ -10,22 +10,14 @@
   <body style="margin: 0; overflow: hidden;">
     <a-scene embedded arjs vr-mode-ui="enabled: false">
       <a-marker preset="hiro">
-        <!--1. esfera rosa -->
-          <a-sphere position="-1.2 0.35 0"
-          radius="0.25"
-          color="#E189CE"
-          <!--2. Cilindro al centro -->
-          <a-cylinder position="0 0.35 0"
-          radius="0.25"
-          height="0.7"
-          color="#7ec0ef"
-          <!--3. Cubo a la derecha -->
-          <a-box position="1.2 0.3 0"
-          width="0.45"
-          height="0.45"
-          depth="0.45"
-          color="#91c761"
-          ></a-box>
+  <!-- 1. Esfera rosa -->
+  <a-sphere position="-0.9 0.4 0" radius="0.35" color="#E189CE"></a-sphere>
+
+  <!-- 2. Cubo al centro -->
+  <a-box position="0 0.35 0" width="0.6" height="0.6" depth="0.6" color="#F7C59F"></a-box>
+
+  <!-- 3. Cilindro a la derecha -->
+  <a-cylinder position="0.9 0.4 0" radius="0.3" height="0.7" color="#9AD1D4"></a-cylinder>
       </a-marker>
       <a-entity camera></a-entity>
     </a-scene>
